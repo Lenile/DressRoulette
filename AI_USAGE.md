@@ -102,3 +102,9 @@ Icône : faite à la main, sans IA, par une proche de l'auteur (un cercle chroma
 - Fait par l'IA, à la demande de Lénile : icône réduite en 256x256 (256 couleurs, fond transparent), puis envoyée sur GitHub via le navigateur, dans ce dépôt et dans la branche de soumission DalamudPluginsD17. L'empreinte SHA-256 a été vérifiée aux deux endroits.
 - Fait par l'IA : la déclaration d'IA dit maintenant « made by hand » au lieu de « drawn by hand », plus juste pour une icône partie d'un cercle chromatique existant.
 - Rien n'a été généré par IA dans l'image elle-même.
+
+### 2026-12-10 — Données des thèmes et contraintes compactées
+
+- Demandé par Lénile, après accord de l'équipe Dalamud pour mettre à jour pendant la relecture : rendre les fichiers de données plus lisibles.
+- Fait par l'IA : `themes.json` et `constraints.json` réécrits avec un élément par ligne (environ 2 200 lignes en moins). Contenu identique, vérifié automatiquement.
+- Testé : tests de la logique relancés, tous passent (mêmes thèmes du jour qu'avant). Pas de nouveau test en jeu, le code n'a pas changé.
