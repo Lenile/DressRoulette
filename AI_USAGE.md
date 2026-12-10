@@ -108,3 +108,9 @@ Icône : faite à la main, sans IA, par une proche de l'auteur (un cercle chroma
 - Demandé par Lénile, après accord de l'équipe Dalamud pour mettre à jour pendant la relecture : rendre les fichiers de données plus lisibles.
 - Fait par l'IA : `themes.json` et `constraints.json` réécrits avec un élément par ligne (environ 2 200 lignes en moins). Contenu identique, vérifié automatiquement.
 - Testé : tests de la logique relancés, tous passent (mêmes thèmes du jour qu'avant). Pas de nouveau test en jeu, le code n'a pas changé.
+
+### 2026-12-10 — Version 1.0.0.1
+
+- Demandé par Lénile : publier la version avec les données compactées, pour qu'elle apparaisse comme mise à jour dans le dépôt de test.
+- Fait par l'IA : version passée à 1.0.0.1 (fichier du projet et `repo.json`), nouvelle Release GitHub, soumission mise à jour.
+- Testé : contenu identique à la 1.0.0.0, tests de la logique passés.
